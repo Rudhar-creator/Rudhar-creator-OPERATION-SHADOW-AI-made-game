@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#05070a">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <title>OPERATION SHADOW</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="hud" class="hidden"></div>
+  <div id="touch" class="hidden"></div>
+  <div id="menu"></div>
+  <div id="rotate" class="hidden"><i></i><b>TURN YOUR DEVICE SIDEWAYS</b><span>Operation Shadow plays in landscape. If the screen does not turn, switch off rotation lock.</span><button type="button">QUIT TO MAIN MENU</button></div>
+  <div id="boot">
+    <div class="boot-box">
+      <div class="boot-title">OPERATION <span>SHADOW</span></div>
+      <div class="boot-sub" id="boot-msg">DEPLOYING TO TIMES SQUARE…</div>
+      <div class="boot-bar"><i id="boot-fill"></i></div>
+    </div>
+  </div>
+  <script src="dist/assets.js"></script>
+  <script src="dist/game.js"></script>
+</body>
+</html>
